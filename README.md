@@ -2,6 +2,8 @@
 
 这是一个使用 `browser-use` 自动化工具从 Tableau Dashboard 提取数据的演示项目。
 
+![Agent History](agent_history.gif)
+
 ## 项目结构
 
 ```
